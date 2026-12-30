@@ -1,6 +1,6 @@
 # Hi, I'm Geofrey Pembwa 👋
 
-I build software that people can use every day — on the desktop, on a phone and on the web.
+I am a software engineer and AI developer. I build software that people can use every day — on the desktop, on a phone and on the web.
 
 ## 🚀 Projects I am most proud of
 
