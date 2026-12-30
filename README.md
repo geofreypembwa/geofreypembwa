@@ -32,6 +32,21 @@ I am a software engineer and AI developer. I build software that people can use 
 - [C-Number-Guessing-Game](https://github.com/geofreypembwa/C-Number-Guessing-Game) — console guessing game
 - [C_Programming](https://github.com/geofreypembwa/C_Programming) — basics, control flow, patterns, functions and small projects
 
+## 📊 GitHub stats
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=geofreypembwa" alt="GitHub streak stats" />
+</p>
+
+<p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=geofreypembwa" alt="Top languages by repo" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=geofreypembwa" alt="GitHub stats" />
+</p>
+
+<p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=geofreypembwa" alt="Profile details" />
+</p>
+
 ## 📫 Find me
 
 - Portfolio: [geofreypembwa.github.io/FUTURE_FS_01](https://geofreypembwa.github.io/FUTURE_FS_01/)
